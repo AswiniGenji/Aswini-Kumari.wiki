@@ -1,0 +1,1 @@
+# Differences between database, Data Warehouse and Data Lake
